@@ -1,0 +1,57 @@
+# Agent Configuration for Agentic Pipeline
+
+agents:
+  orchestrator:
+    max_retries: 3
+    timeout: 300
+    priority: 10
+    description: "Supervises and coordinates all agents"
+
+  privacy:
+    enable_pii_detection: true
+    enable_consent_check: true
+    data_retention_days: 30
+    description: "Ensures privacy and ethical compliance"
+
+  image_analysis:
+    enable_diagram_detection: true
+    preprocessing_mode: "adaptive"
+    quality_threshold: 0.7
+    description: "Analyzes and preprocesses images"
+
+  ocr:
+    prefer_local: false
+    fallback_enabled: true
+    confidence_threshold: 0.5
+    engines:
+      - api
+      - florence
+      - got
+      - easyocr
+    description: "Performs OCR with intelligent engine selection"
+
+  qa:
+    enable_validation: true
+    min_text_length: 20
+    check_hallucination: true
+    description: "Validates and corrects OCR output"
+
+  document:
+    format: "docx"
+    embed_diagrams: true
+    add_metadata: true
+    description: "Generates formatted Word documents"
+
+ethics:
+  enable_bias_detection: true
+  enable_transparency_logging: true
+  require_user_consent: true
+  anonymize_data: false
+  description: "Ethical AI guidelines"
+
+system:
+  max_concurrent_agents: 6
+  message_queue_size: 1000
+  log_level: "INFO"
+  enable_metrics: true
+  description: "System-wide settings"
