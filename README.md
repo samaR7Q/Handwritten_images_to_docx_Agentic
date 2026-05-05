@@ -219,9 +219,6 @@ python diagnose.py
 
 This is an academic project demonstrating agentic AI principles. Contributions welcome!
 
-## 📝 License
-
-MIT License - See LICENSE file for details
 
 ## 🎓 Academic Context
 
@@ -238,12 +235,6 @@ This project demonstrates:
 - **GOT-OCR 2.0** - Advanced OCR model
 - **Streamlit** - Web interface framework
 
-## 📧 Support
-
-For issues or questions:
-1. Check [Troubleshooting Guide](TROUBLESHOOTING.md)
-2. Run diagnostics: `python diagnose.py`
-3. Review documentation in `docs/`
 
 ## 🚀 Quick Links
 
